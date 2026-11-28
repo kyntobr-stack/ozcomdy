@@ -1,11 +1,5 @@
 [
   {
-    "nome": "KEDNY SILVA EM OSASCO - TERAPIA DE CASAL",
-    "url": "https://www.sympla.com.br/evento/kedny-silva-em-osasco-terapia-de-casal/3634012",
-    "img": "https://images.sympla.com.br/6aea1a6f515f6-xs.jpg",
-    "dataStr": "SEX, 27 NOV · 21:00\nKEDNY SILVA EM OSASCO - TERAPIA DE CASAL\nOz Comedy - Osasco, SP"
-  },
-  {
     "nome": "IGOR GUEDES - STAND UP COMEDY",
     "url": "https://www.sympla.com.br/evento/igor-guedes-stand-up-comedy/3631979",
     "img": "https://images.sympla.com.br/6adf8260a50e8-xs.jpg",
@@ -46,5 +40,11 @@
     "url": "https://www.sympla.com.br/evento/welson-nunes-em-osasco-sessao-extra/3653118",
     "img": "https://images.sympla.com.br/6af5c3c99101c-xs.jpg",
     "dataStr": "SEG, 14 DEZ · 21:30\nWelson Nunes em osasco (sessão extra)\nOZ Comedy - Osasco, SP"
+  },
+  {
+    "nome": "APOSTOLO ARNALDO EM OSASCO",
+    "url": "https://www.sympla.com.br/evento/apostolo-arnaldo-em-osasco/3638714",
+    "img": "https://images.sympla.com.br/6afddfc53a987-xs.jpg",
+    "dataStr": "SEX, 18 DEZ · 21:00\nAPOSTOLO ARNALDO EM OSASCO\nOZ Comedy - Osasco, SP"
   }
 ]
