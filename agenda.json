@@ -1,11 +1,5 @@
 [
   {
-    "nome": "JHORDAN MATHEUS EM OSASCO",
-    "url": "https://www.sympla.com.br/evento/jhordan-matheus-em-osasco/3645115",
-    "img": "https://images.sympla.com.br/6af4ac0f28188-xs.jpg",
-    "dataStr": "TER, 08 DEZ · 21:30\nJHORDAN MATHEUS EM OSASCO\nOZ Comedy - Osasco, SP"
-  },
-  {
     "nome": "XAXAXOU EM OSASCO",
     "url": "https://www.sympla.com.br/evento/xaxaxou-em-osasco/3638709",
     "img": "https://images.sympla.com.br/6aec8c066c6e1-xs.jpg",
@@ -46,5 +40,11 @@
     "url": "https://www.sympla.com.br/evento/apostolo-arnaldo-pesadelo-de-mais-para-internet/3638714",
     "img": "https://images.sympla.com.br/6afddfc53a987-xs.jpg",
     "dataStr": "SEX, 18 DEZ · 21:00\nAPOSTOLO ARNALDO (Pesadelo de mais para internet)\nOZ Comedy - Osasco, SP"
+  },
+  {
+    "nome": "MAGICAMENTE EM OSASCO - STAND UP COMEDY",
+    "url": "https://www.sympla.com.br/evento/magicamente-em-osasco-stand-up-comedy/3644939",
+    "img": "https://images.sympla.com.br/6af5c437db1e2-xs.jpg",
+    "dataStr": "SAB, 19 DEZ · 21:00\nMAGICAMENTE EM OSASCO - STAND UP COMEDY\nOZ Comedy - Osasco, SP"
   }
 ]
